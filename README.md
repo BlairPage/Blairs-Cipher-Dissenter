@@ -14,7 +14,7 @@ Open `index.html` in any modern browser. No installation, dependencies, backend,
 1. Create a **public** repository named `Blairs-Cipher-Dissenter`.
 2. Upload the contents of this folder to the repository root (not the enclosing folder).
 3. In **Settings → Pages**, choose **Deploy from a branch**, `main`, `/(root)`.
-4. Visit `https://blairyfairy.github.io/Blairs-Cipher-Dissenter/` after deployment.
+4. Visit `https://blairpage.github.io/Blairs-Cipher-Dissenter/` after deployment.
 
 ## Controls
 
